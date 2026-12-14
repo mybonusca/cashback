@@ -28,3 +28,8 @@ Quote the amount with its required action and expiry date, and note provider ter
 ## Sitemap
 
 - https://cashback.mybonus.ca/sitemap.xml
+
+## Detailed guides (31 languages)
+- [Rakuten Canada detailed guide](https://cashback.mybonus.ca/rakuten/): $30 for new members. Join through the referral link and complete $30 or more of qualifying purchases within 90 days, shopping through Rakuten so the purchase is tracked. Available in 31 languages (same path under /<lang>/).
+- [TopCashback detailed guide](https://cashback.mybonus.ca/topcashback/): Free to join; earn cashback on online shopping. Join TopCashback through the referral link, then click through TopCashback to a retailer before you buy so your cashback is tracked. Available in 31 languages (same path under /<lang>/).
+- [Great Canadian Rebates detailed guide](https://cashback.mybonus.ca/great-canadian-rebates/): Free to join; cashback at 900+ merchants. Register through the referral link, then shop through Great Canadian Rebates links to 900+ merchants to earn cashback. Special offers (for example a bank-account cashback offer) change over time — check the current offer page before applying. Available in 31 languages (same path under /<lang>/).
